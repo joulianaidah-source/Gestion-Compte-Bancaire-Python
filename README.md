@@ -1,7 +1,7 @@
-**Nom :** HONORE
-**Prénom :** Jouliana Ida
-**Projet :** Gestion d'un compte bancaire
-**Langage de programmation :** Python
+- **Nom :** HONORE
+- **Prénom :** Jouliana Ida
+- **Projet :** Gestion d'un compte bancaire
+- **Langage de programmation :** Python
 
 ## 📖 Présentation du projet
 
