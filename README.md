@@ -1,2 +1,22 @@
 # Gestion-Compte-Bancaire-Python
-Application Python permettant de gérer un compte bancaire : consultation du solde, dépôt, retrait, transfert d'argent et sécurisation par code PIN.
+
+ Nom : HONORE
+ Prénom : Jouliana Ida
+ Projet : Gestion d'un compte bancaire
+ Langage de programmation : Python
+
+## Description du projet
+
+Ce projet consiste à développer une application
+en Python permettant de simuler la gestion
+d'un compte bancaire.
+
+## Fonctionnalités
+
+- Authentification par code PIN
+- Consultation du solde
+- Dépôt d'argent
+- Retrait d'argent
+- Transfert d'argent
+- Consultation des opérations
+- Gestion des erreurs
